@@ -18,6 +18,7 @@ Stock | Comment
 
 ### Institutes
 
+- [**NEW**](http://htmlpreview.github.io/?https://github.com/suntong/HFL/blob/main/I_NEW.html)
 - [**fairholme_fairx**](http://htmlpreview.github.io/?https://github.com/suntong/HFL/blob/main/I_fairholme_fairx.html)
 - [**thrive_capital**](http://htmlpreview.github.io/?https://github.com/suntong/HFL/blob/main/I_thrive_capital.html)
 - [**proxima_capital_management**](http://htmlpreview.github.io/?https://github.com/suntong/HFL/blob/main/I_proxima_capital_management.html)
